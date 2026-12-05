@@ -12,13 +12,13 @@
     <img src="https://img.shields.io/badge/pnpm-333.svg?logo=pnpm&style=flat" alt="pnpm">
   </a>
   <a href="https://ja.vitejs.dev/">
-    <img src="https://img.shields.io/badge/Vite-5.4.1-646CFF.svg?logo=vite&style=flat" alt="Vite">
+    <img src="https://img.shields.io/badge/Vite-8.4.1-646CFF.svg?logo=vite&style=flat" alt="Vite">
   </a>
   <a href="https://biomejs.dev/">
-    <img src="https://img.shields.io/badge/Biome-1.8.3-60A5FA.svg?logo=biome&style=flat" alt="Biome">
+    <img src="https://img.shields.io/badge/Biome-2.6.10-60A5FA.svg?logo=biome&style=flat" alt="Biome">
   </a>
   <a href="https://stylelint.io/">
-    <img src="https://img.shields.io/badge/Stylelint-16.8.2-263238.svg?logo=stylelint&style=flat" alt="Stylelint">
+    <img src="https://img.shields.io/badge/Stylelint-18.2.0-263238.svg?logo=stylelint&style=flat" alt="Stylelint">
   </a>
   <a href="https://www.typescriptlang.org/">
     <img src="https://img.shields.io/badge/TypeScript-333.svg?logo=typescript&style=flat" alt="TypeScript">
@@ -41,7 +41,7 @@
 
 ## コマンド一覧
 
-依存インストール
+`package.json` で指定された pnpm のバージョンで依存関係をインストールします。
 
 ```bash
 pnpm i --frozen-lockfile
@@ -93,27 +93,26 @@ ex) ビルドファイル出力先を 親ディレクトリの `static` に変�
 import autoprefixer from 'autoprefixer';
 import { defineConfig } from 'vite';
 
-export default defineConfig(() => {
-  return {
-    build: {
--     outDir: "static",
-+     outDir: "../static",
-      assetsDir: 'assets',
-      rollupOptions: {
-        input: 'src/index.ts',
-        output: {
-          entryFileNames: '[name].js',
-          chunkFileNames: '[name].js',
-          assetFileNames: '[name].[ext]',
-        },
+export default defineConfig({
+  build: {
+-   outDir: "static",
++   outDir: "../static",
+    assetsDir: 'assets',
+    target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
+    rolldownOptions: {
+      input: 'src/index.ts',
+      output: {
+        entryFileNames: '[name].js',
+        chunkFileNames: '[name].js',
+        assetFileNames: '[name].[ext]',
       },
     },
-    css: {
-      postcss: {
-        plugins: [autoprefixer],
-      },
+  },
+  css: {
+    postcss: {
+      plugins: [autoprefixer],
     },
-  };
+  },
 });
 ```
 
