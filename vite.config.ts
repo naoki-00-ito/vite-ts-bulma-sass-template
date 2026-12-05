@@ -6,8 +6,6 @@ export default defineConfig(() => {
     build: {
       outDir: 'static',
       assetsDir: 'assets',
-      // Keep the browser targets used by Vite 5.
-      target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
       rolldownOptions: {
         input: 'src/index.ts',
         output: {
