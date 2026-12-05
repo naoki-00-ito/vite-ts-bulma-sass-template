@@ -6,7 +6,7 @@ export default defineConfig(() => {
     build: {
       outDir: 'static',
       assetsDir: 'assets',
-      rollupOptions: {
+      rolldownOptions: {
         input: 'src/index.ts',
         output: {
           entryFileNames: '[name].js',

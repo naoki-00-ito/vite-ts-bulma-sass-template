@@ -1,5 +1,6 @@
 import './styles/index.scss';
-import testConsole from './scripts/test-console';
+import testConsole from './scripts/test-console.ts';
+
 window.addEventListener('load', () => {
   testConsole('End Load');
 });
