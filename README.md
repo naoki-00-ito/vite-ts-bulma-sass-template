@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://nodejs.org/en/">
-    <img src="https://img.shields.io/badge/Node.js-22.4.1-5FA04E.svg?logo=node.js&style=flat" alt="Node.js">
+    <img src="https://img.shields.io/badge/Node.js-26.14.0-5FA04E.svg?logo=node.js&style=flat" alt="Node.js">
   </a>
   <a href="https://pnpm.io/ja/">
     <img src="https://img.shields.io/badge/pnpm-333.svg?logo=pnpm&style=flat" alt="pnpm">
