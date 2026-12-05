@@ -87,26 +87,28 @@ Example) Changing the build output to `static` in the parent directory
 import autoprefixer from 'autoprefixer';
 import { defineConfig } from 'vite';
 
-export default defineConfig({
-  build: {
--   outDir: "static",
-+   outDir: "../static",
-    assetsDir: 'assets',
-    target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
-    rolldownOptions: {
-      input: 'src/index.ts',
-      output: {
-        entryFileNames: '[name].js',
-        chunkFileNames: '[name].js',
-        assetFileNames: '[name].[ext]',
+export default defineConfig(() => {
+  return {
+    build: {
+-     outDir: "static",
++     outDir: "../static",
+      assetsDir: 'assets',
+      target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
+      rolldownOptions: {
+        input: 'src/index.ts',
+        output: {
+          entryFileNames: '[name].js',
+          chunkFileNames: '[name].js',
+          assetFileNames: '[name].[ext]',
+        },
       },
     },
-  },
-  css: {
-    postcss: {
-      plugins: [autoprefixer],
+    css: {
+      postcss: {
+        plugins: [autoprefixer],
+      },
     },
-  },
+  };
 });
 ```
 
