@@ -12,13 +12,13 @@
     <img src="https://img.shields.io/badge/pnpm-333.svg?logo=pnpm&style=flat" alt="pnpm">
   </a>
   <a href="https://ja.vitejs.dev/">
-    <img src="https://img.shields.io/badge/Vite-5.4.1-646CFF.svg?logo=vite&style=flat" alt="Vite">
+    <img src="https://img.shields.io/badge/Vite-8.4.1-646CFF.svg?logo=vite&style=flat" alt="Vite">
   </a>
   <a href="https://biomejs.dev/">
-    <img src="https://img.shields.io/badge/Biome-1.8.3-60A5FA.svg?logo=biome&style=flat" alt="Biome">
+    <img src="https://img.shields.io/badge/Biome-2.6.10-60A5FA.svg?logo=biome&style=flat" alt="Biome">
   </a>
   <a href="https://stylelint.io/">
-    <img src="https://img.shields.io/badge/Stylelint-16.8.2-263238.svg?logo=stylelint&style=flat" alt="Stylelint">
+    <img src="https://img.shields.io/badge/Stylelint-18.2.0-263238.svg?logo=stylelint&style=flat" alt="Stylelint">
   </a>
   <a href="https://www.typescriptlang.org/">
     <img src="https://img.shields.io/badge/TypeScript-333.svg?logo=typescript&style=flat" alt="TypeScript">
